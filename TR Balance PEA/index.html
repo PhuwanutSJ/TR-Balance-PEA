@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TR Balance PEA</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <img src="pea-logo.png"
+             class="logo">
+
+        <div>
+
+            <h1>TR Balance PEA</h1>
+
+            <div class="sub-title">
+                ระบบคำนวณโหลดของหม้อแปลง
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MENU -->
+
+    <div class="top-menu">
+
+        <button class="menu-btn active"
+                onclick="showPage('calcPage',this)">
+
+            คำนวณ
+        </button>
+
+        <button class="menu-btn"
+                onclick="showPage('historyPage',this)">
+
+            ประวัติ
+        </button>
+
+    </div>
+
+    <!-- CALCULATE PAGE -->
+
+    <div id="calcPage">
+
+        <div class="card">
+
+            <div class="grid">
+
+                <div>
+                    <label>PEA.No.</label>
+
+                    <input type="text"
+                           id="peaNo">
+                </div>
+
+                <div>
+                    <label>สถานที่</label>
+
+                    <input type="text"
+                           id="location">
+                </div>
+
+                <div>
+                    <label>GPS (Lat, Long)</label>
+
+                    <div style="
+                        display:flex;
+                        gap:5px;
+                        align-items:center;
+                    ">
+
+                        <input type="text"
+                               id="gps"
+                               placeholder="Lat, Long"
+                               readonly>
+
+                        <button type="button"
+                                onclick="getLocation()"
+                                style="
+                                    width:70px;
+                                    margin:0;
+                                    padding:0;
+                                    font-size:12px;
+                                    height:34px;
+                                ">
+                            GPS
+                        </button>
+
+                    </div>
+                </div>
+
+                <div>
+                    <label>ขนาดหม้อแปลง</label>
+
+                    <select id="transformerSize">
+
+                        <option value="20">20 kVA</option>
+                        <option value="30">30 kVA</option>
+                        <option value="50">50 kVA</option>
+                        <option value="100">100 kVA</option>
+                        <option value="160">160 kVA</option>
+                        <option value="250">250 kVA</option>
+                        <option value="315">315 kVA</option>
+                        <option value="400">400 kVA</option>
+                        <option value="500">500 kVA</option>
+
+                    </select>
+                </div>
+
+                <div>
+                    <label>ประเภท</label>
+
+                    <select id="phaseType">
+
+                        <option value="1">1 เฟส</option>
+                        <option value="3">3 เฟส</option>
+
+                    </select>
+                </div>
+
+                <div>
+                    <label>Power Factor (PF)</label>
+
+                    <input type="number"
+                           step="0.01"
+                           id="pf"
+                           value="0.85">
+                </div>
+
+                <div>
+                    <label>จำนวนฟีดเดอร์</label>
+
+                    <select id="feederCount">
+
+                        <option value="1">1 ฟีดเดอร์</option>
+                        <option value="2">2 ฟีดเดอร์</option>
+                        <option value="3">3 ฟีดเดอร์</option>
+                        <option value="4">4 ฟีดเดอร์</option>
+
+                    </select>
+                </div>
+
+            </div>
+
+            <div id="feeders"></div>
+
+            <div class="result" id="result"></div>
+
+            <div class="button-group">
+
+                <button onclick="calculateLoad()">
+                    คำนวณโหลด
+                </button>
+
+                <button onclick="exportPDF()"
+                        class="pdf-btn">
+
+                    Export PDF
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- HISTORY PAGE -->
+
+    <div id="historyPage"
+         style="display:none;">
+
+        <div class="history-card">
+
+            <div class="history-title">
+                ประวัติการคำนวณ
+            </div>
+
+            <div id="historyList">
+                ไม่มีประวัติ
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="developer">
+        Developed by ส.อ.ภูวณัตย์ ศรีจันทร์ ผปร.กฟส.มัญจาคีรี
+    </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
