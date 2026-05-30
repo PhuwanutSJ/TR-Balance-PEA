@@ -1,0 +1,306 @@
+body{
+    margin:0;
+    padding:6px;
+    background:#f1f1f1;
+    font-family:Arial;
+    font-size:13px;
+}
+
+.container{
+    max-width:480px;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    color:#6a1b9a;
+    margin:4px 0 8px;
+    font-size:20px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    padding:8px;
+    box-shadow:0 0 6px rgba(0,0,0,0.08);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:5px;
+}
+
+label{
+    font-size:11px;
+    font-weight:bold;
+}
+
+input,select{
+    width:100%;
+    padding:6px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    box-sizing:border-box;
+    margin-top:2px;
+    font-size:12px;
+    height:34px;
+}
+
+.feeder{
+    margin-top:6px;
+    background:#fafafa;
+    border-radius:8px;
+    padding:6px;
+    border:1px solid #ddd;
+}
+
+.feeder-title{
+    font-size:12px;
+    font-weight:bold;
+    margin-bottom:4px;
+    color:#6a1b9a;
+}
+
+.feeder-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:4px;
+}
+
+.result{
+    margin-top:8px;
+    background:#f8f8f8;
+    padding:8px;
+    border-radius:8px;
+    line-height:1.45;
+    font-size:12px;
+    min-height:40px;
+}
+
+.result h2{
+    margin:0 0 5px;
+    font-size:15px;
+    color:#6a1b9a;
+}
+
+.result-row{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:2px;
+}
+
+.button-group{
+    display:flex;
+    gap:6px;
+    margin-top:8px;
+}
+
+.button-group button{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    color:white;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.button-group button:first-child{
+    background:#6a1b9a;
+}
+
+.pdf-btn{
+    background:#d32f2f;
+}
+
+.status-good{
+    color:green;
+    font-weight:bold;
+}
+
+.status-mid{
+    color:#ff9800;
+    font-weight:bold;
+}
+
+.status-high{
+    color:red;
+    font-weight:bold;
+}
+
+hr{
+    border:none;
+    border-top:1px solid #ddd;
+    margin:6px 0;
+}
+
+/* มือถือเล็ก */
+@media(max-width:400px){
+
+    .feeder-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    input,select{
+        font-size:11px;
+        height:32px;
+    }
+
+    h1{
+        font-size:18px;
+    }
+}
+.header{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-bottom:8px;
+}
+
+.header div{
+    flex:1;
+}
+
+h1{
+    text-align:center;
+    color:#6a1b9a;
+    margin:0;
+    font-size:20px;
+}
+
+.sub-title{
+    text-align:center;
+    font-size:11px;
+    color:#666;
+    margin-top:2px;
+}
+
+.logo{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+}
+
+.sub-title{
+    text-align:center;
+    font-size:11px;
+    color:#666;
+    margin-top:-4px;
+}
+
+
+.developer{
+    text-align:right;
+    font-size:10px;
+    color:#777;
+    margin-top:6px;
+    padding-right:4px;
+}
+
+.top-menu{
+    display:flex;
+    gap:6px;
+    margin-bottom:8px;
+}
+
+.menu-btn{
+    flex:1;
+    background:white;
+    color:#6a1b9a;
+    border:2px solid #6a1b9a;
+    padding:10px;
+    border-radius:10px;
+    font-weight:bold;
+    font-size:13px;
+}
+
+.menu-btn.active{
+    background:#6a1b9a;
+    color:white;
+}
+
+.history-item{
+    background:white;
+    border-radius:12px;
+    padding:10px;
+    margin-bottom:8px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.08);
+    border-left:5px solid #6a1b9a;
+}
+
+.history-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:6px;
+}
+
+.history-pea{
+    font-size:14px;
+    font-weight:bold;
+    color:#6a1b9a;
+}
+
+.history-date{
+    font-size:10px;
+    color:#777;
+}
+
+.history-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:6px;
+    margin-top:6px;
+}
+
+.history-box{
+    background:#f5f5f5;
+    border-radius:8px;
+    padding:6px;
+    text-align:center;
+}
+
+.history-box-title{
+    font-size:10px;
+    color:#777;
+}
+
+.history-box-value{
+    font-size:13px;
+    font-weight:bold;
+    margin-top:2px;
+}
+
+.history-status{
+    margin-top:8px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.history-buttons{
+    display:flex;
+    gap:6px;
+    margin-top:8px;
+}
+
+.history-buttons button{
+    flex:1;
+    margin:0;
+    padding:8px;
+    font-size:12px;
+}
+
+.delete-btn{
+    background:#d32f2f;
+}
+
+.pdf-history-btn{
+    background:#1976d2;
+}
+
+.phase-box{
+    background:#f3e5f5;
+    padding:6px;
+    border-radius:8px;
+}
